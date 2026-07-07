@@ -1,0 +1,14 @@
+services:
+  pdf-conversion:
+    build: .
+    image: pdf-conversion-http:local
+    container_name: pdfconv
+    ports:
+      - "8080:8080"
+    environment:
+      SofficePath: /usr/bin/soffice
+      PdfAVersion: "2"
+      ConversionTimeoutSeconds: "120"
+      # Set to the user-assigned managed identity client id when deployed.
+      # AzureClientId: "<client-id>"
+    restart: unless-stopped

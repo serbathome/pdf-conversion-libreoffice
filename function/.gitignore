@@ -1,0 +1,16 @@
+## .NET / Azure Functions
+bin/
+obj/
+out/
+*.user
+
+## Local settings & secrets
+local.settings.json
+
+## IDE
+.vs/
+.idea/
+
+## OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,24 @@
+# Build output
+bin/
+obj/
+out/
+
+# Local settings & secrets
+**/local.settings.json
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Docs / infra not needed in the image
+README.md
+infra/
